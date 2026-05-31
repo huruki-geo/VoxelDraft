@@ -74,3 +74,73 @@ please open an issue or start a discussion.
 ## ⭐ Support
 
 If you like VoxelDraft, consider starring the repo!
+
+
+# My Web Apps
+
+A small collection of browser-based tools I built.
+
+## VoxelDraft
+
+**VoxelDraft** is a free online voxel editor that runs entirely in your browser.
+
+No downloads. No accounts. Just start building.
+
+🌐 [VoxelDraft](https://voxeldraft.com)
+
+### Features
+
+* Create voxel models directly in the browser
+* Use basic shapes such as boxes, spheres, cylinders, and pyramids
+* Edit models with simple transform and painting tools
+* Build with custom color palettes
+* Export your voxel creations
+* Works without installation or sign-up
+
+### Use Cases
+
+VoxelDraft is useful for:
+
+* voxel art
+* game assets
+* icons and isometric objects
+* quick 3D prototyping
+* creative experiments
+
+---
+
+## Pomoria
+
+**Pomoria** is a customizable focus timer for people who have outgrown ordinary Pomodoro apps.
+
+Build flexible work/break sequences, mix ambient sounds, add notes, keep your timer visible with Picture-in-Picture, and share your focus setup.
+
+🌐 [Pomoria](https://pomoria.app)
+
+### Features
+
+* Custom focus and break sequences
+* White, pink, and brown noise
+* Rain and binaural sound layers
+* Notes and context for each step
+* Picture-in-Picture timer
+* Shareable focus setups
+* Runs directly in the browser
+
+### Use Cases
+
+Pomoria is useful for:
+
+* studying
+* writing
+* coding
+* exam practice
+* deep work
+* long focus sessions
+
+## Why these tools?
+
+Both tools are designed to be lightweight, browser-based, and easy to start using immediately.
+
+No heavy setup. No unnecessary friction. Just open the app and begin.
+
